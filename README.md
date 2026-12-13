@@ -1,4 +1,5 @@
 # Eksamen-IKT2004-02.06.26
+> This is an old school project created for educational purposes. It is no longer actively developed or maintained.
 
 ## Case
 Et selskap som driver med bryluppsplanlegging, vil lage en webbasert løsning.
